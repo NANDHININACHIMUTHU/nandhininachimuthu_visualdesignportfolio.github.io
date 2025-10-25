@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Visual Design Portfolio — Nandhini Nachimuthu</title>
+  <meta name="description" content="Portfolio showcasing visual design projects: branding, UI, posters, illustrations." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#00b4d8;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,var(--bg),#061022);}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:32px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7b61ff);display:flex;align-items:center;justify-content:center;color:#042431;font-weight:700;font-size:18px}
+    nav{display:flex;gap:16px;align-items:center}
+    .btn{padding:10px 14px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.04);cursor:pointer}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;margin-bottom:36px}
+    .hero h1{font-size:36px;margin:0 0 8px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .profile-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .profile-img{width:100%;height:200px;border-radius:10px;background:linear-gradient(135deg,#7b61ff,#00b4d8);display:flex;align-items:center;justify-content:center;color:white;font-size:20px}
+
+    /* Projects */
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin:22px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .thumb{height:160px;border-radius:8px;background:#071226;margin-bottom:12px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    .tag{display:inline-block;padding:6px 8px;border-radius:8px;font-size:12px;background:rgba(255,255,255,0.03)}
+
+    /* About + Contact */
+    .two-col{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:22px}
+    .about p{color:var(--muted);line-height:1.6}
+    .contact{padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03)}
+    input,textarea{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+
+    /* Footer */
+    footer{margin-top:36px;padding:18px 0;color:var(--muted);text-align:center}
+
+    /* Responsive */
+    @media (max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr} .two-col{grid-template-columns:1fr} }
+    @media (max-width:600px){.grid{grid-template-columns:1fr} .logo{width:48px;height:48px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NN</div>
+        <div>
+          <div style="font-weight:700">Nandhini Nachimuthu</div>
+          <div style="font-size:13px;color:var(--muted)">Visual Designer • UI • Branding • Educator</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Design that tells stories — clear, bold, useful.</h1>
+        <p>I'm a visual designer focused on brand systems, UI/UX visuals, and high-impact marketing assets. Below are selected projects with brief case studies and downloadable assets.</p>
+        <div style="display:flex;gap:12px;align-items:center">
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn" href="/assets/Your_Resume.pdf" target="_blank">Download resume</a>
+        </div>
+      </div>
+
+      <aside class="profile-card">
+        <div class="profile-img">Profile Image</div>
+        <div style="margin-top:10px">
+          <div style="font-weight:700">Nandhini Nachimuthu</div>
+          <div style="font-size:13px;color:var(--muted)">Erode, Tamil Nadu — Visual Designer & Educator</div>
+          <div style="margin-top:10px;color:var(--muted);font-size:13px">Tools: Figma · Photoshop · Illustrator · After Effects</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects">
+      <div class="section-title">
+        <h2 style="margin:0">Selected projects</h2>
+        <div style="color:var(--muted);font-size:13px">Case studies — branding, UI, print</div>
+      </div>
+
+      <div class="grid">
+        <!-- Repeat this card for each project -->
+        <article class="card">
+          <div class="thumb">Salonfazia — App UI (Internship)</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <div style="font-weight:700">Salonfazia</div>
+            <div class="tag">UI / QA</div>
+          </div>
+          <div style="color:var(--muted);font-size:14px">Internship project: tested and refined the user interface, prepared test cases and improved usability across admin and user flows. Tools used: Selenium IDE, basic UI tweaks and documentation.</div>
+          <div style="margin-top:10px;display:flex;gap:8px">
+            <a class="btn" href="#">View case study</a>
+            <a class="btn" href="#">Download</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Guest Lecture — 2D &amp; 3D Animation Materials</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <div style="font-weight:700">Animation Workshop</div>
+            <div class="tag">Illustration / Motion</div>
+          </div>
+          <div style="color:var(--muted);font-size:14px">Designed lecture visuals and poster series for a one‑day guest lecture on 2D &amp; 3D animation technology used in college workshops and promotional materials.</div>
+          <div style="margin-top:10px;display:flex;gap:8px">
+            <a class="btn" href="#">View</a>
+            <a class="btn" href="#">High-res</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">Course Materials &amp; Student Projects</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <div style="font-weight:700">Teaching Portfolio</div>
+            <div class="tag">Education / Design</div>
+          </div>
+          <div style="color:var(--muted);font-size:14px">Collection of instructional design assets, slide decks, and student project showcases (UI mockups, posters and small brand systems) created while teaching software and graphic design subjects.</div>
+          <div style="margin-top:10px;display:flex;gap:8px">
+            <a class="btn" href="#">View</a>
+            <a class="btn" href="#">Download</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about" class="two-col">
+      <div class="about">
+        <h3>About me</h3>
+        <p>I’m <strong>Nandhini Nachimuthu</strong>, a Visual Designer and former Assistant Professor (M.Tech in Information Technology) based in Erode, Tamil Nadu. I specialise in brand identity, UI visuals, and instructional design for technical courses. My background in academia and product testing helps me combine clear communication with practical, user-focused solutions.</p>
+        <p>Approach: research → sketches → component-driven design → iterate with stakeholders. Available for freelance and full‑time roles.</p>
+      </div>
+
+      <aside class="contact">
+        <h4>Contact</h4>
+        <p style="color:var(--muted);font-size:14px">Email: <a href="mailto:nandhininachimuthu05@gmail.com">nandhininachimuthu05@gmail.com</a></p>
+        <p style="color:var(--muted);font-size:14px">Behance · Dribbble · LinkedIn links</p>
+        <div style="margin-top:6px">Share brief: </div>
+        <input type="text" placeholder="Project name / short brief" />
+        <textarea rows="4" placeholder="Tell me about the project, timeline, budget (optional)"></textarea>
+        <div style="margin-top:8px"><a class="btn" href="#">Send</a></div>
+      </aside>
+    </section>
+
+    <footer>
+      © {YEAR} Nandhini Nachimuthu — Designed with care. Replace this portfolio with your images and case studies.
+    </footer>
+  </div>
+
+  <!--
+    HOW TO USE / DEPLOY
+    1. Replace placeholder text/images with your assets.
+    2. Save this file as index.html. Put project images in /assets/ and update srcs.
+    3. To host on GitHub Pages: create a repo named `yourname.github.io`, push index.html to the main branch.
+       Then visit https://yourname.github.io
+    4. For Behance/Dribbble, export case study images and upload directly to those platforms.
+    5. If you want a multi-page site or CMS (Netlify/Eleventy/Next.js), I can convert this template accordingly.
+  -->
+</body>
+</html>
